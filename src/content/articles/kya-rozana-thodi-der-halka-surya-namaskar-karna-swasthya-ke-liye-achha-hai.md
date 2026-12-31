@@ -3,11 +3,11 @@ title: "क्या रोजाना थोड़ी देर हल्क�
 category: "Yoga & Movement"
 pubDate: 2026-12-31
 description: "रोजाना हल्का सूर्य नमस्कार करने के फायदे, आयुर्वेद और विज्ञान की नजर से सही तरीका, सावधानियां और आसान सुझाव।"
-image: "/images/articles/kya-rozana-thodi-der-halka-surya-namaskar-karna-swasthya-ke-liye-achha-hai.jpg"
+image: "/images/articles/kya-rozana-thodi-der-halka-surya-namaskar-karna-swasthya-ke-liye-achha-hai.webp"
 ---
 <figure style="margin:35px auto; text-align:center;">
   <img
-    src="/images/articles/kya-rozana-thodi-der-halka-surya-namaskar-karna-swasthya-ke-liye-achha-hai.jpg"
+    src="/images/articles/kya-rozana-thodi-der-halka-surya-namaskar-karna-swasthya-ke-liye-achha-hai.webp"
     alt="हल्का सूर्य नमस्कार करते हुए व्यक्ति"
     loading="lazy"
     style="

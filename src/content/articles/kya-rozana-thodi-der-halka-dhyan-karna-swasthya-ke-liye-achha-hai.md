@@ -3,11 +3,11 @@ title: "क्या रोजाना थोड़ी देर हल्क�
 category: "Mind & Stress"
 pubDate: 2026-12-31
 description: "रोजाना हल्का ध्यान करने से मानसिक शांति, तनाव कम करने और समग्र स्वास्थ्य पर क्या असर पड़ता है। आयुर्वेद और आधुनिक विज्ञान की नजर से आसान समझ।"
-image: "/images/articles/kya-rozana-thodi-der-halka-dhyan-karna-swasthya-ke-liye-achha-hai.jpg"
+image: "/images/articles/kya-rozana-thodi-der-halka-dhyan-karna-swasthya-ke-liye-achha-hai.webp"
 ---
 <figure style="margin:35px auto; text-align:center;">
   <img
-    src="/images/articles/kya-rozana-thodi-der-halka-dhyan-karna-swasthya-ke-liye-achha-hai.jpg"
+    src="/images/articles/kya-rozana-thodi-der-halka-dhyan-karna-swasthya-ke-liye-achha-hai.webp"
     alt="हल्का ध्यान करते हुए शांत मुद्रा में बैठी महिला"
     loading="lazy"
     style="

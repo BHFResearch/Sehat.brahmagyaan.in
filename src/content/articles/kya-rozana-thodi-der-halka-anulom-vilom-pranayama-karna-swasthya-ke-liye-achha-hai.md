@@ -3,11 +3,11 @@ title: "क्या रोजाना थोड़ी देर हल्क�
 category: "Yoga & Movement"
 pubDate: 2026-12-31
 description: "रोजाना हल्का अनुलोम-विलोम प्राणायाम तनाव कम करने, सांस की लय सुधारने और मन को शांत रखने में सहायक हो सकता है। आयुर्वेद, योग और आधुनिक विज्ञान की नजर से पूरा विवरण।"
-image: "/images/articles/kya-rozana-thodi-der-halka-anulom-vilom-pranayama-karna-swasthya-ke-liye-achha-hai.jpg"
+image: "/images/articles/kya-rozana-thodi-der-halka-anulom-vilom-pranayama-karna-swasthya-ke-liye-achha-hai.webp"
 ---
 <figure style="margin:35px auto; text-align:center;">
   <img
-    src="/images/articles/kya-rozana-thodi-der-halka-anulom-vilom-pranayama-karna-swasthya-ke-liye-achha-hai.jpg"
+    src="/images/articles/kya-rozana-thodi-der-halka-anulom-vilom-pranayama-karna-swasthya-ke-liye-achha-hai.webp"
     alt="हल्का अनुलोम-विलोम प्राणायाम करते हुए व्यक्ति का क्लोज-अप"
     loading="lazy"
     style="

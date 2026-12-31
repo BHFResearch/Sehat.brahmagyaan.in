@@ -3,11 +3,11 @@ title: "क्या रोजाना थोड़ी सी सौंफ व�
 category: "Digestion & Agni"
 pubDate: 2026-12-31
 description: "सौंफ की गुनगुनी चाय पाचन, गैस और आराम के लिए कैसे मदद कर सकती है – आयुर्वेद और आधुनिक विज्ञान की नजर से सरल जानकारी।"
-image: "/images/articles/kya-rozana-thodi-si-saunf-wali-chai-peena-pachan-ke-liye-achha-hai.jpg"
+image: "/images/articles/kya-rozana-thodi-si-saunf-wali-chai-peena-pachan-ke-liye-achha-hai.webp"
 ---
 <figure style="margin:35px auto; text-align:center;">
   <img
-    src="/images/articles/kya-rozana-thodi-si-saunf-wali-chai-peena-pachan-ke-liye-achha-hai.jpg"
+    src="/images/articles/kya-rozana-thodi-si-saunf-wali-chai-peena-pachan-ke-liye-achha-hai.webp"
     alt="सौंफ वाली गुनगुनी चाय का कप हाथ में लिए हुए व्यक्ति"
     loading="lazy"
     style="

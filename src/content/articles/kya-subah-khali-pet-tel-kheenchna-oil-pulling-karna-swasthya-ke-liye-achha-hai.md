@@ -3,11 +3,11 @@ title: "क्या सुबह खाली पेट तेल कर्ष�
 category: "Ayurveda & Lifestyle"
 pubDate: 2026-12-31
 description: "सुबह खाली पेट तेल कर्षण (Oil Pulling) की आयुर्वेदिक परंपरा, आधुनिक शोध और सुरक्षित तरीका जानें। मुंह के स्वास्थ्य और समग्र लाभ पर संतुलित चर्चा।"
-image: "/images/articles/kya-subah-khali-pet-tel-kheenchna-oil-pulling-karna-swasthya-ke-liye-achha-hai.jpg"
+image: "/images/articles/kya-subah-khali-pet-tel-kheenchna-oil-pulling-karna-swasthya-ke-liye-achha-hai.webp"
 ---
 <figure style="margin:35px auto; text-align:center;">
   <img
-    src="/images/articles/kya-subah-khali-pet-tel-kheenchna-oil-pulling-karna-swasthya-ke-liye-achha-hai.jpg"
+    src="/images/articles/kya-subah-khali-pet-tel-kheenchna-oil-pulling-karna-swasthya-ke-liye-achha-hai.webp"
     alt="सुबह खाली पेट तेल कर्षण करते हुए व्यक्ति"
     loading="lazy"
     style="
